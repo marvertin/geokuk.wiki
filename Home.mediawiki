@@ -8,3 +8,25 @@
 
 [[Kategorie:Software (geocaching)]]
 [[Kategorie:Software:geokuk]]
+
+
+Dokumentace je psaná samotnými uživateli.
+*[[plánování výletů|Plánování výletů.]] '''!!! NOVÉ !!!'''
+*[[načítání keší a jiných waypointů|Načítání keší a jiných waypointů.]]
+*[[české geodetické body|Podpora českých geodetických bodů.]]
+*[[tvorba vlastních ikon|Tvorba vlastních ikon kešoidů.]]
+
+*[[firewall|Co dělat, když jsem za firewallem?]]
+
+*[[Geokuk/aaa/bb|to je ono]]
+
+== Dialogy ==
+[[Geokuk/Dialog/Render|Rendrování map pro GoogleEarth, pro OZI Explorer nebo jen velké obrázky.]]
+
+
+[[Kategorie:Software (geocaching)]]
+[[Kategorie:Software:geokuk]]
+
+
+[[Kategorie:Software (geocaching)]]
+[[Kategorie:Software:geokuk]]
