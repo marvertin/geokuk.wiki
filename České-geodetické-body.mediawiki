@@ -1,4 +1,4 @@
-Program [[Geokuk]] usnadňuje vyhledávání [[http://wiki.geocaching.cz/wiki/Czech_Geodetic_Points]]. Zobrazuje na mapovém podkladu mapy.cz geodetické body a dokáže rozlišit, které z nich již byly založeny jako waymarky mnou, někým jiným a které na založení ještě čekají.
+Program [[http://geokuk.cz]] usnadňuje vyhledávání [[http://wiki.geocaching.cz/wiki/Czech_Geodetic_Points]]. Zobrazuje na mapovém podkladu mapy.cz geodetické body a dokáže rozlišit, které z nich již byly založeny jako waymarky mnou, někým jiným a které na založení ještě čekají.
 
 Postup:
 http://archaikum.cz/gc/wm_czech_geodetic_points.php
