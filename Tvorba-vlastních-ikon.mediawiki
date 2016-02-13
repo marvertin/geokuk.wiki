@@ -34,9 +34,11 @@ V každém z kořenů je vždy adresář '''map''' (nekdy třeba budou i další
        + Vyvoj
           + skloX
           + skloY
-          - skla.txt obsahuje ... seznam podadresaru sklo*, které definují překrývající se vrstvy pro
+          - skla.txt obsahuje ... seznam podadresaru sklo*, 
+                                  které definují překrývající se vrstvy pro
                                   vlastní vykreslování ikon
-          - groups.properties ... obsahuje definici typ!=texovy popis. (pocet pismen typu je dulezity?)
+          - groups.properties ... obsahuje definici typ!=texovy popis.
+                                  (pocet pismen typu je dulezity?)
           - iconOfSada.png (???k cemu???)
        + Dalsi sada
 
