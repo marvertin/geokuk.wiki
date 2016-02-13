@@ -216,7 +216,3 @@ Pak už zbývá jen do gpx souborů pro každou zastávku správně uvést
   resp. příslušný symbol dopravního prostředku
 
 A na mapě se zastávky objevily. Definice se nijak nedotkne zobrazení dalších bodů, protože ty zůstávají zobrazeny implicitním způsobem. Jen jsem doplnil nové body.
-
-
-[[Kategorie:Software (geocaching)]]
-[[Kategorie:Software:geokuk]]
