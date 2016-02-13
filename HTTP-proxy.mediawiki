@@ -6,7 +6,3 @@ Pokud je mezi uživatelskou stanicí a Internetem firewall, který blokuje pří
  java -jar -Xmx256m -Dhttp.proxyHost=HOST -Dhttp.proxyPort=PORT geokuk.jar
 
 Přitom HOST a PORT je nutné zjistit od správce sítě nebo se podívat do nastavení webového prohlížeče.
-
-
-[[Kategorie:Software (geocaching)]]
-[[Kategorie:Software:geokuk]]
