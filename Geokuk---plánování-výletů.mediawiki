@@ -1,0 +1,35 @@
+Tento popis platí od verze 3.0.0
+
+Bylo zcela předěláno plánování výletů oproti verzi 2. 
+Nyní je možné:
+*Do výletu zařazovat stage multin a mysterek.
+*Stanovit pořadí výletu.
+*Kreslit přímo cesty mezi jednotlivými kešoidy.
+*Měřit délku cesty
+*Výlety ukládat do libovolného GPX souboru a načítat je.
+
+==Jak mám rychle začít?==
+*Stiskni klávesu CRTL, jezdi myší po mapě a klikej na kešoidy nebo i na mapu mimo kešoidy, bude se kreslit cesta.
+*Pokud potřebuješ upravit cestu, tak myší posunuj body po mapě, můžeš body navážet na kešoidy i odvážet je z nich.
+*Když chceš zalomit úsek cesty, chytni ho a táhni, bude do cesty přidán bod, pokud úsek opět narovnáš, bod zmizí.
+*V menu "Výlety" a po stisku pravého tlačítka myši nad bouskem (bod nebo úsek) najdeš bohatou škálu činností.
+*Pravým tlačítkem myši kliknutým na holou mapu odvybereš cestu a můžeš začít kreslit novou.
+
+==A teď trochu koncepce==
+*V paměti progamu můžeš mít nahrán vždy jeden soubor s výletem (ale neboj se, můžeš přiimportovat cesty z dalších souborů, ne jak v MapSource). 
+*V jednom souboru může být více cest. 
+*Cesta je orientovaná. 
+*Cesta se skládá z tzv. bousků. Bousek je buď bod nebo úsek mezi dvěma body. Cesta vždy začíná a končí bodem, tyto body nazveme startovní a cílový.
+*Pokud startovní a cílový bod splývají, je cesta uzavřená. Startovní a cílový bod se pak chovají jako bod jediný.
+*Triviální cesta je daná jediným bodem a je bez úseků. Tato cesta se za uzavřenou nepovažuje. Vyskytuje se vyjímečně především když začínáme kreslit cestu. Všechny takové cesty lze jedním příkazem vymazat.
+*Cesty se do GPS souboru ukládají jako <trk>.
+*Každá cesta bude mít jméno, pokud toto jméno je v <trk><name> elementu. 
+
+*Úsek cesty může být normální nebo vzdušný. Normální úseky používáme pro pěší či cyklo trasu, vzdušné pro přejezdy vlakem či automobilem, kdy nás průběh vlastní trasy nezajímá. Dély vzdušných úseků se nezapočítávají do délek cesty. Vzdušné úseky jsou kresleny přerušovanou čarou. Tuto vlastnost úseku lze přepínat.
+
+
+A další informace nechť dopíší uživatelé.
+
+
+[[Kategorie:Software (geocaching)]]
+[[Kategorie:Software:geokuk]]
