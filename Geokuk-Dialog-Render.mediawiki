@@ -12,14 +12,14 @@ V rendrovacím okně pak zvolíme:
 
 === Určení výstupu ===
 
-==== Papírové měřítko. ====
-Nastavíme v jakém měřítku má být hotová mapa. Ihned se vedle objeví rozměr výsledku v milimetrech a hustota v různých jednotkách. Asi nejdůležitější údaj je DPI (body na palec). Pokud tiskneme, je údaj DPI přímo použit (vhodná je hodnota kolem 300). Při výstupu do souboru by tento údaj měl být zapsán do souboru s obrázkem. To však Geokuk zatím neumí, protože v Javě je to dost problematické. Údaj tedy do obrázku musíme zapsat rukama. Já používám IrfanView, který navzdory svůmu názvu dokáže tento údaj nastavit a také dokáže při tisku tento údaj respektovat. U windowsích tiskátek jsem nic takového nenašel. Také můžeme v rendrovacím okně vidět schématický náčrt papíru ve formátu A na výšku na šířku nebo oboje. Purpurově je zde vyznačen obdélník, do kterého by se obrázek vytisknul. Písmena uvnitř ukazují nejmenší možný formát papíru, na který je možné vybraný výřez ve vybraném měřítku vytisknou.
+;Papírové měřítko
+: Nastavíme v jakém měřítku má být hotová mapa. Ihned se vedle objeví rozměr výsledku v milimetrech a hustota v různých jednotkách. Asi nejdůležitější údaj je DPI (body na palec). Pokud tiskneme, je údaj DPI přímo použit (vhodná je hodnota kolem 300). Při výstupu do souboru by tento údaj měl být zapsán do souboru s obrázkem. To však Geokuk zatím neumí, protože v Javě je to dost problematické. Údaj tedy do obrázku musíme zapsat rukama. Já používám IrfanView, který navzdory svůmu názvu dokáže tento údaj nastavit a také dokáže při tisku tento údaj respektovat. U windowsích tiskátek jsem nic takového nenašel. Také můžeme v rendrovacím okně vidět schématický náčrt papíru ve formátu A na výšku na šířku nebo oboje. Purpurově je zde vyznačen obdélník, do kterého by se obrázek vytisknul. Písmena uvnitř ukazují nejmenší možný formát papíru, na který je možné vybraný výřez ve vybraném měřítku vytisknou.
 
-==== Výstupní složka ====
-Složka kam budou umístěny výstupy (kromě tisku), lze přímo z rendrovacího okna vyvolat její změnu v dialogu "Umístění souborů".
+;výstupní složka
+: Složka kam budou umístěny výstupy (kromě tisku), lze přímo z rendrovacího okna vyvolat její změnu v dialogu "Umístění souborů".
 
-==== Výstupní soubor ====
-Jméno výstupního souboru. Je možné jméno zadat nebo vybrat jedno z navrhovaných. Jméno je navrhováno podle pozice záměrného kříže v hlavním okně. Pokud záměrný kříž není zobrazen tak podle středu hlavního okna. Kliknutím na vhodné místo, třeba nějaké město můžete rychl zvolit vhodný název charakteristický pro Zobrazí se paír formátu A na výšku na šířku nebo oboje. Purpurově je zde vyznačen obdélník, do kterého by se obrázek vytisknul. Písmena uvnitř ukazují nejmenší možný formát papíru, na který je možné vybraný výřez ve vybraném měřítku vytisknou.
+;Výstupní soubor
+: Jméno výstupního souboru. Je možné jméno zadat nebo vybrat jedno z navrhovaných. Jméno je navrhováno podle pozice záměrného kříže v hlavním okně. Pokud záměrný kříž není zobrazen tak podle středu hlavního okna. Kliknutím na vhodné místo, třeba nějaké město můžete rychl zvolit vhodný název charakteristický pro Zobrazí se paír formátu A na výšku na šířku nebo oboje. Purpurově je zde vyznačen obdélník, do kterého by se obrázek vytisknul. Písmena uvnitř ukazují nejmenší možný formát papíru, na který je možné vybraný výřez ve vybraném měřítku vytisknou.
 
 == Specifické vlastnosti jednotlivých formátů ==
 === Tisk ===
@@ -30,7 +30,3 @@ Bude, bude
 Bude, bude
 === Kmz soubor pro Google Earth nebo GarminOregon ===
 Bude, bude
-
-
-[[Kategorie:Software (geocaching)]]
-[[Kategorie:Software:geokuk]]
