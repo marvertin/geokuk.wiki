@@ -7,7 +7,7 @@ http://archaikum.cz/gc/wm_czech_geodetic_points.php
 
 Geokuk rozpozná, že soubory dataz obsahují geodetické body a nikoli kešky a bude je prezentovat jako geodetické body (přesto, že jsou v GPX jako keše). Poté se pokusí všechny waymarky kategorie ''Czech Geodetic Point'' spárovat s geodetickými body.
 
-[[Soubor:Snímek Geokuku s českými geodetickými body.png]]
+[[https://github.com/marvertin/geokuk/blob/master/doc/Sn%C3%ADmek%20Geokuku%20s%20%C4%8Desk%C3%BDmi%20geodetick%C3%BDmi%20body.png]]
 
 ----
 V současné době nejsou GPX soubory v <tt>dataz*.zip</tt> souborech přímo použitelné, protože XML není validní. Chybí zde jmméno namespace.  Rozbalte si tečdy zipy a doplněte tučně kurzívový text na druhý řádek podle tohoto příkladu:
