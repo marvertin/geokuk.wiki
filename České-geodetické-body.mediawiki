@@ -1,4 +1,4 @@
-Program [[Geokuk]] usnadňuje vyhledávání [[Czech Geodetic Points]]. Zobrazuje na mapovém podkladu mapy.cz geodetické body a dokáže rozlišit, které z nich již byly založeny jako waymarky mnou, někým jiným a které na založení ještě čekají.
+Program [[Geokuk]] usnadňuje vyhledávání [[http://wiki.geocaching.cz/wiki/Czech_Geodetic_Points]]. Zobrazuje na mapovém podkladu mapy.cz geodetické body a dokáže rozlišit, které z nich již byly založeny jako waymarky mnou, někým jiným a které na založení ještě čekají.
 
 Postup:
 http://archaikum.cz/gc/wm_czech_geodetic_points.php
@@ -15,7 +15,3 @@ V současné době nejsou GPX soubory v <tt>dataz*.zip</tt> souborech přímo po
  <?xml version="1.0" encoding="utf-8"?>
  <gpx '''''xmlns:groundspeak=<nowiki>"http://www.groundspeak.com/cache/1/0"</nowiki>''''' <nowiki>xmlns:xsi="http://w...</nowiki>
 Autora jsem již požádal o doplnění do původních sopuiborů, potom bude možné toto upozornění smazat.
-
-
-[[Kategorie:Software (geocaching)]]
-[[Kategorie:Software:geokuk]]
