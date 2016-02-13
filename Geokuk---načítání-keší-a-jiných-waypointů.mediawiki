@@ -1,0 +1,9 @@
+* [[Geokuk]] načítá veškeré soubory s příponami <tt>.gpx</tt>, <tt>.geokuk</tt> a <tt>.zip</tt>.
+* Soubory musejí být umístěny v adresáři "Soubor/Umístění souborů/Složka s keškami získanými z Geogetu nebo jiného programu".
+* Soubory se načtou po spuštění Geokuku a po každé změně, neexistuje příkaz pro jejich explicitní načtení.
+
+Hlavním a nejvíce podporovaným formátem je nyní formát GPX, který nahrazuje dřívější narychlo vytvořený speciální formát "geokuk". Formát "geokuk" je stále podporován, ale nebude aktualizován o nově zpracovávané atributy. Proto přes formát "geouk" již nelze načíst čas nálezu, jehož zpracování bylo přidáno až v geokuku verze 2. Nevýhodou formátu GPX je pomalost jeho načítání i vytváření, tato nevýhoda je vyvážena tím, že není nutné psát speciální makro.
+
+
+[[Kategorie:Software (geocaching)]]
+[[Kategorie:Software:geokuk]]
