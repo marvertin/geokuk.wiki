@@ -34,7 +34,7 @@ Přesto si můžeš kliknutím ve stavovém řádku na slůvko _"zdroje"_ zobraz
 
 A teď záleží na tom, jaký program na správu keší používáš.
 
-## GeoGet
+#### GeoGet
 To děláš dobře, GeoGet je ta správná volba pro české kačery. Je vytvořen ne proto, aby existoval nějaký program, ale aby pomáhal. Jeho ovládání je na rozdíl od jiných programů intuitivní.
 
 1. Nainstaluj si do geogetu [plugin geokuk](http://geoget.ararat.cz/doku.php/user:skript:geokuk?s[]=geokuk).
@@ -42,10 +42,14 @@ To děláš dobře, GeoGet je ta správná volba pro české kačery. Je vytvoř
 
 Můžeš dát samozřejmě běžný export z Geogetu do zmíněné složky, ale ten soubor bude zbytečně velký a načítání dat bude trvat dlouho.
 
-## GSAK
+#### GSAK
 
-## jiný
+Stáhni si exportní makro pro GSAK [export_to_geokuk.gsk](http://www.geocaching.cz/forum/viewthread.php?forum_id=7&thread_id=12917&getfile=170398)
+Autorem makra je [XiXi_team](http://www.geocaching.cz/profile.php?lookup=5953). O makru se můžeš více dočíst v [samostatném vlákně](http://www.geocaching.cz/forum/viewthread.php?forum_id=7&thread_id=12917).
 
-Tak si nahrej získané pocket query do složky s daty geokuku. GPX soubory (i zazipované) se načtou, ale přijdeš o hodnocení keší, o Malcorovy bestOf bookmarky, o oficální hodnocení keší a také o označení vlastních keší. Nebudš zde mít ani finální waypointy vyřešených mysterek. Raději se zamysli, zda si nenainstalovat Geoget, protože exportem z něj získáte nejúplnější informace.
+_(A nebo lepší bude přejít na GeoGet. Je bezplatný, český, lepší a logičtější.)_
 
-## žádný
+#### jiný nebo žádný
+
+Tak si nahrej získané pocket query do složky s daty geokuku. GPX soubory (i zazipované) se načtou, ale přijdeš o hodnocení keší, o Malcorovy bestOf bookmarky, o oficální hodnocení keší a také o označení vlastních keší. Nebudeš zde mít ani finální waypointy vyřešených mysterek. Raději se zamysli, zda si nenainstalovat Geoget, protože exportem z něj získáte nejúplnější informace.
+
