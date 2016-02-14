@@ -1,0 +1,1 @@
+http://geokuk.cz - (c) 2009-2016 Martin Veverka
