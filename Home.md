@@ -1,4 +1,4 @@
-# [geokuk.cz](http://geokuk.cz)
+# [Geokuk](http://geokuk.cz)
 **Plánování geovýletů za na českých mapách.** 
 
 * podpora pro geocaching
