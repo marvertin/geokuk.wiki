@@ -7,5 +7,4 @@ Plánování geovýletů za na českých mapách.
 Více informací se dozvíte na 
 **[hlavní stránkce programu Geokuk] (http://geokuk.cz)**
 
-
-> TODO Screenshot
+![Geokuk screenshot ](https://github.com/marvertin/geokuk/blob/master/doc/screenshot-3.6.0.jpg)
