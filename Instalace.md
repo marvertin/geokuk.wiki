@@ -46,4 +46,6 @@ Můžeš dát samozřejmě běžný export z Geogetu do zmíněné složky, ale 
 
 ## jiný
 
+Tak si nahrej získané pocket query do složky s daty geokuku. GPX soubory (i zazipované) se načtou, ale přijdeš o hodnocení keší, o Malcorovy bestOf bookmarky, o oficální hodnocení keší a také o označení vlastních keší. Nebudš zde mít ani finální waypointy vyřešených mysterek. Raději se zamysli, zda si nenainstalovat Geoget, protože exportem z něj získáte nejúplnější informace.
+
 ## žádný
