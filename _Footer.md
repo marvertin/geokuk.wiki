@@ -1,1 +1,1 @@
-Geokuk: http://geokuk.cz - plánování geovýletů na [českých mapách](http://mapy.cz)- (c) 2009-2016 Martin Veverka
+**Geokuk**: http://geokuk.cz - plánování geovýletů na [českých mapách](http://mapy.cz)- (c) 2009-2016 Martin Veverka
