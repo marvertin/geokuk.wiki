@@ -35,7 +35,12 @@ Přesto si můžeš kliknutím ve stavovém řádku na slůvko _"zdroje"_ zobraz
 A teď záleží na tom, jaký program na správu keší používáš.
 
 ## GeoGet
-To děláš dobře, GeoGet je ta správná volba pro české kačery. Je vytvořen ne proto, aby existoval nějaký program, ale aby pomáhal. Jeho ovládání je na  rozdíl od jiných programů intuitivní.
+To děláš dobře, GeoGet je ta správná volba pro české kačery. Je vytvořen ne proto, aby existoval nějaký program, ale aby pomáhal. Jeho ovládání je na rozdíl od jiných programů intuitivní.
+
+1. Nainstaluj si do geogetu [plugin geokuk](http://geoget.ararat.cz/doku.php/user:skript:geokuk?s[]=geokuk).
+2. Vyexportuj keše z GeoGetu makrem _Ctrl+E / GeoKuk GPX (bez listingu a logu)_ do složky geogetu nastavené viz výše.
+
+Můžeš dát samozřejmě běžný export z Geogetu do zmíněné složky, ale ten soubor bude zbytečně velký a načítání dat bude trvat dlouho.
 
 ## GSAK
 
