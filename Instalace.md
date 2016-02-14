@@ -3,19 +3,20 @@ Stránka je ve výstavbě:
 Budou sem přesunuty a aktualizovány informace z této stránky:
 http://geokuk.cz/spust.html
 
-# Instalace Java
+# Rozchození Geokuk
+## Instalace Java
 Pokud ještě nemáte nainstalovanou Javu, tak si ji [instalujeme](https://www.java.com/download/). Postupujeme podle pokynů na Oracle stránkách.
 
-# Stažení Geokuk
+## Stažení Geokuk
 
 Stáhneme si [nejnovější verzi](https://github.com/marvertin/geokuk/releases/latest) vybereme si jednu z možností:
 * **exe** pro MS Windows
 * **jar** pro libovolnou platformu
 
-# Instalace Geokuk
+## Instalace Geokuk
 Žádná instalace není, stačí nakopírovat stažený soubor do libovolné složky.
 
-# Spuštění Geokuk
+## Spuštění Geokuk
 #### geokuk-x.y.z.exe
 Jen pro MS Windows. Program umístíme kamkoli a přímo spustíme.
     
@@ -26,4 +27,18 @@ Multiplatformní. Sputíme příkazem:
 
     java -jar geoku.x.y.z.jar
 
+# Nahrání keší do Geokuk
+V programu Geokuk v menu vyber volbu _Soubor / Umístění souborů_. Hned první položka udává složku, ve které budou hledány soubory s kešemi s příponami _gpx_, _zip _nebo zastaralým _geokuk_. Do této složky musíš umístit jeden nebo více souborů se seznamem keší (doporučený formát a přípona je GPX, přípona _geokuk _je jen pro zpětnou kompatibilitu). Geokuk **automaticky** soubory v této složce otevře. (Pokud hledáš v menu programu explicitní otevření nebo načtení, hledáš marně.)
 
+Přesto si můžeš kliknutím ve stavovém řádku na slůvko _"zdroje"_ zobrazit seznam zdrojů v zadané složce a zaškrtnout, které chceš vidět.
+
+A teď záleží na tom, jaký program na správu keší používáš.
+
+## GeoGet
+To děláš dobře, GeoGet je ta správná volba pro české kačery. Je vytvořen ne proto, aby existoval nějaký program, ale aby pomáhal. Jeho ovládání je na  rozdíl od jiných programů intuitivní.
+
+## GSAK
+
+## jiný
+
+## žádný
