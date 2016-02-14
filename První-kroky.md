@@ -1,32 +1,28 @@
-Stránka je ve výstavbě:
-
-Budou sem přesunuty a aktualizovány informace z této stránky:
-http://geokuk.cz/spust.html
-
 # Rozchození Geokuk
-## Instalace Java
+### Instalace Java
 Pokud ještě nemáte nainstalovanou Javu, tak si ji [instalujeme](https://www.java.com/download/). Postupujeme podle pokynů na Oracle stránkách.
 
-## Stažení Geokuk
+### Stažení Geokuk
 
 Stáhneme si [nejnovější verzi](https://github.com/marvertin/geokuk/releases/latest) vybereme si jednu z možností:
 * **exe** pro MS Windows
 * **jar** pro libovolnou platformu
 
-## Instalace Geokuk
+### Instalace Geokuk
 Žádná instalace není, stačí nakopírovat stažený soubor do libovolné složky.
 
-## Spuštění Geokuk
-#### geokuk-x.y.z.exe
+### Spuštění Geokuk
+##### geokuk-x.y.z.exe
 Jen pro MS Windows. Program umístíme kamkoli a přímo spustíme.
     
     geokuk-x.y.z
 
-#### geokuk-x.y.z
+##### geokuk-x.y.z
 Multiplatformní. Sputíme příkazem:
 
     java -jar geoku.x.y.z.jar
 
+_Pokud jsi měl pocit, že se dříve dal Geokuk spouštět přes WebStart, tak tvůj pocit byl správný. Ale stále větší bezpečnostní obstrukce ze strany webových prohlížečů tento způsob udělali prakticky nepoužitelným. Proto již není podporován. Při splnění jistých podmínek to funguje, ale bez záruky._
 # Nahrání keší do Geokuk
 V programu Geokuk v menu vyber volbu _Soubor / Umístění souborů_. Hned první položka udává složku, ve které budou hledány soubory s kešemi s příponami _gpx_, _zip _nebo zastaralým _geokuk_. Do této složky musíš umístit jeden nebo více souborů se seznamem keší (doporučený formát a přípona je GPX, přípona _geokuk _je jen pro zpětnou kompatibilitu). Geokuk **automaticky** soubory v této složce otevře. (Pokud hledáš v menu programu explicitní otevření nebo načtení, hledáš marně.)
 
