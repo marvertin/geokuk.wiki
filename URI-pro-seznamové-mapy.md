@@ -14,8 +14,10 @@ identifikátor | popis | průhednost
 --------------|---------|--------
 `base-m` | základní mapa | ne
 `ophoto-m` | fotomapa nejnovější | ne
-`wturist-m` | turistická mapa | ne
+`wturist-m` | turistická mapa zkombinovaná s turistickými trasami a cyklotrasami | ne
+`turist-m` | turistická mapa samostatná| ne
 `wturist_winter-m` | zimní turistická mapa | ne
+`turist_winter-m` | zimní turistická mapa trochu jiná | ne
 `turist_aquatic-m` | zimní turistická mapa | ne
 `zemepis-m` | zeměpisná mapa | ne
 `army2-m` | z 19. století  | ne
