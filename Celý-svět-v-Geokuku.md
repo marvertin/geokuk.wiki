@@ -19,7 +19,8 @@ Pokud chci přidat mapový podklad, mám tři možnosti.
 3. Zapíšu jen požadavek na mapy. (Potom záleží na to, kdy někdo provede analýzu a dopíše ji do issue).
 
 ## Jak se přidávají nové mapy do Geokuku?
-Nyní již jednoduše.
+Nyní již jednoduše. připomeňme, že uvnitř Geokuku se  mapovým dlaždicím říká kachle, protože slovo dlaždice je v programu použito k dlaždicím vznikajícím při renfrování mapy pro Google Earth.
+1. Vytvoříme (nebo vybereme) potomka implementaci rozhraní `KachleUrlBuilder`, které ze souřadnic kachle vyrobí URL pro stažení kachle. Jsou zde již hotové implementace, ze kterých se lze inspirovat.
+2. Přidáme jediný řádek pro mapu do třídy `EKaType.java`. Popis parametrů konstruktoru je v této třídě.
 
 
-Přidání dalších mapových
