@@ -21,7 +21,7 @@ Od verze 5 se využívá Merkátorova projekce. Tuto projekci používají jak O
 Pokud chci přidat mapový podklad, mám tři možnosti.
 
 1. Mapu si přidám do programu sám. (Určitě to budu mít.)
-2. Analyzuji, jak se konstruuje URL pro konkrétní dlaždici, zadám požadavek do issue, že chci tyto mapy. (Pokud bude analýza dobře provedena, mapy brzy budou.)
+2. Analyzuji, jak se konstruuje URL pro konkrétní dlaždici, zadám požadavek do [issue](https://github.com/marvertin/geokuk/issues/new), že chci tyto mapy. (Pokud bude analýza dobře provedena, mapy brzy přidáme.)
 3. Zapíšu jen požadavek na mapy. (Potom záleží na to, kdy někdo provede analýzu a dopíše ji do issue).
 
 ## Jak se přidávají nové mapy do Geokuku?
