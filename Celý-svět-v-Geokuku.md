@@ -3,8 +3,13 @@ Od verze 5.0.0 umí Geokuk zobrazovat mapy z celého světa. Jako první mapa by
 Geokuk do verze 4 včetně využívá souřadnicový systém UTM a to jen v zóně 33 v souladu se starými mapami mapy.cz. 
 
 Od verze 5 se využívá Merkátorova projekce. Tuto projekci používají jak Open street mapy, tak nové mapy seznamu na mapy.cz, tak (prý) Google mapy.
+## Rozdíly v chování nových map
+* Nové mapy jsou vždy orientovány k severu, původní byly k severu orientovány jen na 15. poledníku. To znamená, že při rendrování se mapy nemusí srovnávat. WGS mřížky jsou nyní vždy rovnoběžné s okraji okna.
+* UTM mřížka je rovnoběžná s okrajem okna jen na 3. ,9., 15., 21. atd poledníku. Jinak je nakloněna. Při přechodu středu okna přes 0., 6., 12., 18. atd. poledník náhle změní směr, jak se přechází ze zóny do zóny. V původních mapách byla UTM mřížka vždy rovnoběžná s hranami okna.
+* Skutečné měřítko se plynule mění při posouvání výřezu mapy severojižním směrem, je to dáno samotným merkátorovým zobrazením.
+* Lze přejíždět celý svět dokola, výřez se nikde nezasekává.
 
-# Přidání dalších mapových podkladů.
+# Přidávání dalších mapových podkladů.
 
 ## Podmíky, za jakých je možné mapový podklad do Geokuku přidat.
 * Mapy používají zobrazení Mercátor.
