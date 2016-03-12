@@ -4,4 +4,22 @@ Geokuk do verze 4 včetně využívá souřadnicový systém UTM a to jen v zón
 
 Od verze 5 se využívá Merkátorova projekce. Tuto projekci používají jak Open street mapy, tak nové mapy seznamu na mapy.cz, tak (prý) Google mapy.
 
-# ## Přidání dalších mapových podkladů.
+# Přidání dalších mapových podkladů.
+
+## Podmíky, za jakých je možné mapový podklad do Geokuku přidat.
+* Mapy používají zobrazení Mercátor.
+* Dlaždice mají velikost 256 * 256 pixelů.
+* V nejmenší měřítku je celý svět reprezenován jedinou dlaždicí o uvedené velikosti.
+* Dlaždice lze jednotlivě a nezávisle na sobě stáhnout.
+
+## Jak požadovat nové mapy v Geokuku
+Pokud chci přidat mapový podklad, mám tři možnosti.
+1. Mapu si přidám do programu sám. (Určitě to budu mít.)
+2. Analyzuji, jak se konstruuje URL pro konkrétní dlaždici, zadám požadavek do issue, že chci tyto mapy. (Pokud bude analýza dobře provedena, mapy brzy budou.)
+3. Zapíšu jen požadavek na mapy. (Potom záleží na to, kdy někdo provede analýzu a dopíše ji do issue).
+
+## Jak se přidávají nové mapy do Geokuku?
+Nyní již jednoduše.
+
+
+Přidání dalších mapových
