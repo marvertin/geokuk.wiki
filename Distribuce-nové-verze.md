@@ -1,5 +1,3 @@
-1. **`ant imagesdirlist`** aby seaktualizioval seznam obrázků
-1. **`git add src/main/resources/img/content.txt`**, pokud došlo ke změně
 1. V `pom.xml` nastavit distribuovanou verzi na x.y.z (přesně tři čísla)
 1. V `distrib/version.txt` nastavíme distribuovanou verzi (tu stejnou)
 2. Commitneme změny a pushneme na github (větev main)
