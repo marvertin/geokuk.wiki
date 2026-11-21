@@ -1,11 +1,8 @@
-# [Geokuk](http://geokuk.cz)
-**Plánování geovýletů za na českých mapách.** 
+# GeoKuk se přestěhoval
 
-* podpora pro geocaching
-* desktopový platformově nezávislý program (Java)
-* online i offline režim
+Návody a příručka ke GeoKuku jsou ve **[wiki komunitní verze](https://github.com/geokuk-community/geokuk/wiki)**.
 
-Více informací se dozvíte na hlavní stránce programu
-**http://geokuk.cz**
+- Web, stažení a novinky: [geokuk.cz](https://geokuk.cz)
+- Zdrojový kód a hlášení chyb: [github.com/geokuk-community/geokuk](https://github.com/geokuk-community/geokuk)
 
-![Geokuk screenshot ](https://github.com/marvertin/geokuk/blob/master/doc/img/screenshot-3.6.0.jpg)
+Stránky této wiki (návody k verzím 3.x až 5.x) jsou v její historii. Aktuální obdoby najdete v nové wiki, například [Tvorba vlastních ikon](https://github.com/geokuk-community/geokuk/wiki/Tvorba-vlastních-ikon), [HTTP proxy](https://github.com/geokuk-community/geokuk/wiki/HTTP-proxy) a [České geodetické body](https://github.com/geokuk-community/geokuk/wiki/České-geodetické-body).

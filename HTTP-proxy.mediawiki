@@ -1,8 +1,0 @@
-Pokud je mezi uživatelskou stanicí a Internetem firewall, který blokuje přímé http, obvykle správnce dovoluje připojení na web prostřednictvím HTTP proxy, potom jsou tyto možnosti:
-
-* Spouštět Geokuk přes Java webstart (přímo kliknout na spouštěcí odkaz na stránkách geokuku: http://geokuk.ic.cz/geokuk.jnlp. To funguje jen v případě, že je správně nastaven prohlížeč, má dost vysokou verzi, je v něm nainstalovaná dostatečně vysoká Java atd... Pokud není prostředí příliš zastaralé, mělo by to fungovat.
-* Stáhnout JAR a spouštět geokuk explicitně takto:
-
- java -jar -Xmx256m -Dhttp.proxyHost=HOST -Dhttp.proxyPort=PORT geokuk.jar
-
-Přitom HOST a PORT je nutné zjistit od správce sítě nebo se podívat do nastavení webového prohlížeče.
